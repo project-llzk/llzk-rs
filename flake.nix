@@ -1,20 +1,13 @@
 {
   inputs = {
-    llzk-pkgs.url = "github:project-llzk/llzk-nix-pkgs";
+    llzk-lib.url = "github:project-llzk/llzk-lib";
+    llzk-pkgs.follows = "llzk-lib/llzk-pkgs";
     nixpkgs.follows = "llzk-pkgs/nixpkgs";
     flake-utils.follows = "llzk-pkgs/flake-utils";
     rust-overlay = {
       url = "github:oxalica/rust-overlay";
       inputs = {
         nixpkgs.follows = "llzk-pkgs/nixpkgs";
-      };
-    };
-    llzk-lib = {
-      url = "github:project-llzk/llzk-lib";
-      inputs = {
-        nixpkgs.follows = "llzk-pkgs/nixpkgs";
-        flake-utils.follows = "llzk-pkgs/flake-utils";
-        llzk-pkgs.follows = "llzk-pkgs";
       };
     };
     release-helpers.follows = "llzk-lib/release-helpers";
