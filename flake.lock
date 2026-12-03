@@ -19,13 +19,13 @@
     "llzk-lib": {
       "inputs": {
         "flake-utils": [
+          "llzk-lib",
           "llzk-pkgs",
           "flake-utils"
         ],
-        "llzk-pkgs": [
-          "llzk-pkgs"
-        ],
+        "llzk-pkgs": "llzk-pkgs",
         "nixpkgs": [
+          "llzk-lib",
           "llzk-pkgs",
           "nixpkgs"
         ],
@@ -114,7 +114,10 @@
           "flake-utils"
         ],
         "llzk-lib": "llzk-lib",
-        "llzk-pkgs": "llzk-pkgs",
+        "llzk-pkgs": [
+          "llzk-lib",
+          "llzk-pkgs"
+        ],
         "nixpkgs": [
           "llzk-pkgs",
           "nixpkgs"
