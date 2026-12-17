@@ -32,11 +32,11 @@
         "release-helpers": "release-helpers"
       },
       "locked": {
-        "lastModified": 1797458017,
-        "narHash": "sha256-lA/DIZvKsZT0glFpguENvHoXaHSrFO4HKs9gJiFTcpo=",
+        "lastModified": 1797540276,
+        "narHash": "sha256-lHM4NKfdRkMSMnZe9OdliMJA89TaPiYNfI4sfOUF8F0=",
         "owner": "project-llzk",
         "repo": "llzk-lib",
-        "rev": "082ae18bdb09f7cb4c8f54303110933cb31db768",
+        "rev": "59592418fa75a584f4f2b7106e468d769fb4e081",
         "type": "github"
       },
       "original": {
